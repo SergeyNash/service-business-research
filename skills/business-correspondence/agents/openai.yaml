@@ -1,0 +1,14 @@
+interface:
+  display_name: Деловая переписка
+  short_description: Письма и документы, которые достигают цели
+  default_prompt: Используй $business-correspondence, чтобы подготовить ясное деловое
+    сообщение с нужным тоном и действием.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: man_osint — подготовка к интервью
+  short_description: Опыт, профессиональный цифровой след и вопросы
+  default_prompt: Используй $man-osint, чтобы изучить опыт и публичный профессиональный
+    цифровой след кандидата и подготовить вопросы для собеседования.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

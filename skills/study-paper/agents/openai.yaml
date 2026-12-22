@@ -1,0 +1,14 @@
+interface:
+  display_name: 🔎 Разбор научной статьи
+  short_description: Проверка доказательств и применимости к ИТ-поддержке
+  default_prompt: Используй $study-paper для критического разбора статьи и оценки
+    её применимости в эксплуатации.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

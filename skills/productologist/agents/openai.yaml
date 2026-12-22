@@ -1,0 +1,14 @@
+interface:
+  display_name: Продуктолог
+  short_description: Исследование продуктов и выбор подходов
+  default_prompt: Используй $productologist, чтобы выбрать подход, определить главную
+    продуктовую неопределённость и следующий обоснованный шаг.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

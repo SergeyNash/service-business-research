@@ -1,0 +1,15 @@
+interface:
+  display_name: service value stream
+  short_description: Формирует, структурирует, анализирует, визуализирует и перепроектирует
+    сервисные и цифровые процессы. Умеет нейтрально восстанавливать бизнес-процесс
+    по таблицам, документам, заметкам и свободной диктовке без оценки его качества,
+    а также анализировать процесс как сквозной поток создания ценности.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

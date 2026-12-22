@@ -1,0 +1,14 @@
+interface:
+  display_name: Личный помощник
+  short_description: Ясность, решения, разговоры и изменения
+  default_prompt: Используй $personal-assistant, чтобы помочь мне разобраться в ситуации
+    и выбрать следующий шаг.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

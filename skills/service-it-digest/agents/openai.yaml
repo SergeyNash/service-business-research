@@ -1,0 +1,14 @@
+interface:
+  display_name: 🔎 Дайджест ИТ
+  short_description: События, исследования и открытые вопросы эксплуатации ИТ
+  default_prompt: С помощью $service-it-digest подготовь обзор за семь полных дней
+    и обнови реестр тем.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

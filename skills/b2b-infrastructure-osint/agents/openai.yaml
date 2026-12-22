@@ -1,0 +1,14 @@
+interface:
+  display_name: B2B Infrastructure OSINT
+  short_description: Проверяет сигналы будущего спроса на ИТ-сервис
+  default_prompt: Используй $b2b-infrastructure-osint, чтобы проверить компанию по
+    открытым источникам и выявить подтверждённые сигналы инфраструктурных изменений.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

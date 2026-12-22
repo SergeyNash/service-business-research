@@ -1,0 +1,14 @@
+interface:
+  display_name: Финансовый анализ портфеля
+  short_description: Пошаговый финансовый разбор клиентского портфеля
+  default_prompt: Используй $analyze-financial-portfolio, чтобы пошагово проанализировать
+    финансовую часть клиентского портфеля.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

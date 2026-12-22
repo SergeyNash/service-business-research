@@ -1,0 +1,14 @@
+interface:
+  display_name: 🔎 Поиск существующих практик
+  short_description: Поиск первоисточников и проверка сопоставимости данных
+  default_prompt: Используй $research-prior-art для поиска работ и инженерных практик
+    по заданию Research Discovery.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: 🔎 Синтез исследования
+  short_description: Свести наблюдения, оценить уверенность и применимость
+  default_prompt: Используй $research-synthesis, чтобы подвести итоги исследования
+    и показать, как применить выводы в поддержке.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

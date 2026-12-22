@@ -1,0 +1,14 @@
+interface:
+  display_name: M&A Market Sizing
+  short_description: Оценка TAM и SAM для M&A-инфраструктуры
+  default_prompt: Используй $mna-infrastructure-market, чтобы построить реестр M&A-событий
+    и оценить TAM и SAM инфраструктурных услуг.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

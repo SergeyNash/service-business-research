@@ -1,0 +1,23 @@
+interface:
+  display_name: humanize ru
+  short_description: 'Removes signs of machine generation from Russian-language AI
+    text while
+
+    preserving its original register and communicative purpose. Does not turn
+
+    everything into conversational style: scientific text remains scientific,
+
+    business text remains business, and conversational text remains conversational.
+
+    Use when machine-written Russian sounds dry, formulaic, unnatural for its genre,
+
+    or needs adaptation to a specific tone of voice.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

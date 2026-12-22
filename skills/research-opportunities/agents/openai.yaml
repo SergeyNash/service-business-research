@@ -1,0 +1,14 @@
+interface:
+  display_name: 🔎 Возможности для сервисного бизнеса
+  short_description: До трёх идей для роста выручки и маржи с первым шагом
+  default_prompt: Используй $research-opportunities для отбора до трёх возможностей
+    по последнему дайджесту с учётом уже проверенных идей.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

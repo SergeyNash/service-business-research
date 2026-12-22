@@ -1,0 +1,14 @@
+interface:
+  display_name: 🔎 Выбор темы исследования
+  short_description: От ИТ-дайджеста или своего вопроса к плану исследования
+  default_prompt: Используй $research-discovery, чтобы выбрать вопрос из дайджестов
+    и составить задание на исследование.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

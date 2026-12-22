@@ -1,0 +1,14 @@
+interface:
+  display_name: Структурированная выдача
+  short_description: Выбирает и согласует формат результата
+  default_prompt: Используй $publish-structured-result, чтобы подобрать и оформить
+    подходящий формат результата.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

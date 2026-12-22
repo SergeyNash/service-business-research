@@ -1,0 +1,14 @@
+interface:
+  display_name: Сложные собеседники
+  short_description: Разбор поведения и подготовка трудного разговора
+  default_prompt: Используй $handle-irrational-people, чтобы разобрать моего сложного
+    собеседника и подготовить безопасную тактику разговора.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
