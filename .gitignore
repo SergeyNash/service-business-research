@@ -1,0 +1,22 @@
+# Only source files belong in this public repository.
+/*
+!/.gitignore
+!/README.md
+!/skills/
+!/.cline/
+!/.clinerules/
+!/templates/
+!/scripts/
+**/.research/
+**/.hst/
+**/runs/
+**/feedback/
+**/outputs/
+**/digests/
+**/opportunities/
+**/context/
+**/.env*
+**/*.key
+**/*.pem
+**/__pycache__/
+**/.DS_Store
